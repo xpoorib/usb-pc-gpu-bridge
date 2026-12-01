@@ -1,0 +1,67 @@
+name: Bug report
+description: Something doesn't work as documented.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check [Troubleshooting](https://github.com/xpoorib/usb-pc-gpu-bridge/blob/main/docs/troubleshooting.md) first.
+        **Security issues:** don't file here — see SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the PC app's Settings tab and the phone app's Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Connection / USB tunnel
+        - Pairing
+        - Video quality / black screen
+        - Latency / stutter
+        - Audio / microphone
+        - Controller / touch / keyboard / mouse
+        - Game launch / library
+        - UI / accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: Steps to reproduce, what you saw, what you expected.
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: PC — Windows version and GPU (+ driver version)
+      placeholder: "Windows 11 23H2, RTX 3060 (driver 560.94)"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone — model and Android version
+      placeholder: "Pixel 7, Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Connection mode
+      options: ["ADB tunnel (default)", "USB tethering", "Not sure"]
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        Phone: Help → **Copy diagnostics**, paste here. PC: **Export diagnostics** and attach the files.
+        These contain no tokens or device ids, but please look them over first.
+      render: text

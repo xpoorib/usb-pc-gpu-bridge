@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>UsbPcGpuBridge.Protocol.Tests</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Host.Protocol\Host.Protocol.csproj" />
+    <ProjectReference Include="..\..\src\Host.Encoding\Host.Encoding.csproj" />
+    <ProjectReference Include="..\..\src\Host.Streaming\Host.Streaming.csproj" />
+    <ProjectReference Include="..\..\src\Host.Transport\Host.Transport.csproj" />
+  </ItemGroup>
+</Project>

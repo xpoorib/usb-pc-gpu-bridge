@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Core</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="8.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Serilog.Formatting.Compact" Version="2.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Host.Protocol\Host.Protocol.csproj" />
+    <ProjectReference Include="..\Host.Transport\Host.Transport.csproj" />
+    <ProjectReference Include="..\Host.Config\Host.Config.csproj" />
+    <ProjectReference Include="..\Host.Diagnostics\Host.Diagnostics.csproj" />
+    <ProjectReference Include="..\Host.Encoding\Host.Encoding.csproj" />
+    <ProjectReference Include="..\Host.Streaming\Host.Streaming.csproj" />
+    <ProjectReference Include="..\Host.Input\Host.Input.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="UsbPcGpuBridge.Core.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Streaming</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Streaming</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- NAudio: WASAPI loopback capture + WaveOut for mic passthrough (Windows runtime). -->
+    <PackageReference Include="NAudio.Core" Version="2.2.1" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <!-- Concentus: pure managed Opus, no native DLL to ship. -->
+    <PackageReference Include="Concentus" Version="1.1.7" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Host.Protocol\Host.Protocol.csproj" />
+    <ProjectReference Include="..\Host.Transport\Host.Transport.csproj" />
+    <ProjectReference Include="..\Host.Encoding\Host.Encoding.csproj" />
+  </ItemGroup>
+</Project>

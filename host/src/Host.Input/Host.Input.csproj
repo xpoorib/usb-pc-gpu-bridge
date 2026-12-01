@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Input</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Input</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- ViGEmBus client: virtual Xbox 360 controller (requires the ViGEmBus driver). -->
+    <PackageReference Include="Nefarius.ViGEm.Client" Version="1.21.256" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Host.Protocol\Host.Protocol.csproj" />
+  </ItemGroup>
+</Project>

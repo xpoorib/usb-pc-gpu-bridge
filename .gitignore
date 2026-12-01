@@ -1,0 +1,62 @@
+# Build artifacts
+bin/
+obj/
+build/
+out/
+dist/
+Release/
+Debug/
+*.user
+*.suo
+.vs/
+.idea/
+*.iml
+
+# Node
+node_modules/
+tools/node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/release/
+android/captures/
+android/.kotlin/
+android/build/
+*.apk
+*.aab
+android/keystore.properties
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs / secrets
+*.log
+.env
+.env.*
+secrets.json
+local.settings.json
+*.pfx
+*.keystore
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+*.coverage
+.clover/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.ruff_cache/
+.mypy_cache/

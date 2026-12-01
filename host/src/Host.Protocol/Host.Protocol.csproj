@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Protocol</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Protocol</AssemblyName>
+  </PropertyGroup>
+</Project>
