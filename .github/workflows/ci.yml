@@ -57,7 +57,7 @@ jobs:
           --logger "trx;LogFileName=results.trx" --results-directory host/TestResults
       - name: Upload test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: host-test-results
           path: host/TestResults
@@ -85,13 +85,13 @@ jobs:
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-debug-apk
           path: android/app/build/outputs/apk/debug/*.apk
       - name: Upload reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: android-reports
           path: |

@@ -70,7 +70,7 @@ jobs:
         run: gradle --no-daemon testReleaseUnitTest assembleRelease
       - name: Rename
         run: cp app/build/outputs/apk/release/*.apk "$GITHUB_WORKSPACE/usb-pc-gpu-bridge-${VERSION_NAME}.apk"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: apk
           path: usb-pc-gpu-bridge-*.apk
@@ -116,7 +116,7 @@ jobs:
           Expand-Archive pt.zip -DestinationPath out/UsbPcGpuBridge
           Copy-Item LICENSE, THIRD_PARTY_NOTICES.md out/UsbPcGpuBridge/
           Compress-Archive out/UsbPcGpuBridge/* "UsbPcGpuBridge-$env:VERSION-win-x64.zip"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: host
           path: UsbPcGpuBridge-*-win-x64.zip
