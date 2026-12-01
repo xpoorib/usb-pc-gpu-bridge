@@ -75,7 +75,7 @@ jobs:
           distribution: temurin
           java-version: 17
       # No wrapper JAR is committed; CI pins the Gradle version instead.
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: "8.9"
       - name: Lint (ktlint + Android lint)
