@@ -1,0 +1,58 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="UsbPcGpuBridge.UI.App"
+             RequestedThemeVariant="Dark">
+  <Application.Resources>
+    <ResourceDictionary>
+      <!-- Accent + semantic colours. All text/background pairs meet WCAG AA (≥ 4.5:1). -->
+      <Color x:Key="BridgeAccent">#7C8CFF</Color>
+      <Color x:Key="BridgeSurface">#15171C</Color>
+      <Color x:Key="BridgeCard">#1E2129</Color>
+      <Color x:Key="BridgeOk">#5BD68A</Color>
+      <Color x:Key="BridgeWarn">#FFC857</Color>
+      <Color x:Key="BridgeError">#FF6B6B</Color>
+      <SolidColorBrush x:Key="CardBrush" Color="{StaticResource BridgeCard}" />
+      <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource BridgeSurface}" />
+      <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource BridgeAccent}" />
+      <SolidColorBrush x:Key="OkBrush" Color="{StaticResource BridgeOk}" />
+      <SolidColorBrush x:Key="WarnBrush" Color="{StaticResource BridgeWarn}" />
+      <SolidColorBrush x:Key="ErrorBrush" Color="{StaticResource BridgeError}" />
+    </ResourceDictionary>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme />
+    <Style Selector="Border.card">
+      <Setter Property="Background" Value="{StaticResource CardBrush}" />
+      <Setter Property="CornerRadius" Value="14" />
+      <Setter Property="Padding" Value="18" />
+    </Style>
+    <Style Selector="TextBlock.h1"><Setter Property="FontSize" Value="26" /><Setter Property="FontWeight" Value="SemiBold" /></Style>
+    <Style Selector="TextBlock.h2"><Setter Property="FontSize" Value="17" /><Setter Property="FontWeight" Value="SemiBold" /></Style>
+    <Style Selector="TextBlock.muted"><Setter Property="Foreground" Value="#B4B9C6" /></Style>
+    <Style Selector="TextBlock.metric"><Setter Property="FontSize" Value="22" /><Setter Property="FontWeight" Value="Bold" /></Style>
+    <Style Selector="Button.primary">
+      <Setter Property="Background" Value="{StaticResource AccentBrush}" />
+      <Setter Property="Foreground" Value="#0B0D12" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="Padding" Value="16,8" />
+    </Style>
+  </Application.Styles>
+
+  <TrayIcon.Icons>
+    <TrayIcons>
+      <TrayIcon Icon="/Assets/icon.ico" ToolTipText="{Binding TrayTooltip}" Command="{Binding ShowWindowCommand}">
+        <TrayIcon.Menu>
+          <NativeMenu>
+            <NativeMenuItem Header="Open USB PC GPU Bridge" Command="{Binding ShowWindowCommand}" />
+            <NativeMenuItemSeparator />
+            <NativeMenuItem Header="Install / update phone app" Command="{Binding InstallClientCommand}" />
+            <NativeMenuItem Header="Open logs folder" Command="{Binding OpenLogsCommand}" />
+            <NativeMenuItemSeparator />
+            <NativeMenuItem Header="Quit" Command="{Binding QuitCommand}" />
+          </NativeMenu>
+        </TrayIcon.Menu>
+      </TrayIcon>
+    </TrayIcons>
+  </TrayIcon.Icons>
+</Application>

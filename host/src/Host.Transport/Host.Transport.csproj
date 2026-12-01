@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Transport</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Transport</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Host.Protocol\Host.Protocol.csproj" />
+  </ItemGroup>
+</Project>

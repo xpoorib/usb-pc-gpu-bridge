@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>UsbPcGpuBridge.Diagnostics</RootNamespace>
+    <AssemblyName>UsbPcGpuBridge.Diagnostics</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Host.Protocol\Host.Protocol.csproj" />
+    <ProjectReference Include="..\Host.Config\Host.Config.csproj" />
+  </ItemGroup>
+</Project>

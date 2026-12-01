@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/xpoorib/usb-pc-gpu-bridge/security/advisories/new
+    about: Please report security issues privately.
+  - name: Questions & help
+    url: https://github.com/xpoorib/usb-pc-gpu-bridge/discussions
+    about: Setup questions and general discussion.
